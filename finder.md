@@ -9,9 +9,7 @@
 
 ### 他API資料
 https://ch.nicovideo.jp/nico-lab/blomaga/ar930955
-
 https://site.nicovideo.jp/search-api-docs/search.html
-
 https://site.nicovideo.jp/search-api-docs/snapshot.html
 
 
